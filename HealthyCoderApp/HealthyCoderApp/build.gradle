@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.example' // You can change this to your desired group ID
+version = '1.0-SNAPSHOT' // And this to your desired version
+
+repositories {
+    mavenCentral() // This is where Gradle will look for libraries
+}
+
+dependencies {
+    // Add your dependencies here
+    // For example, let's add JUnit 5 for testing
+    testImplementation(platform('org.junit:junit-bom:5.13.4'))
+    testImplementation 'org.junit.jupiter:junit-jupiter-api'
+    testImplementation 'org.junit.jupiter:junit-jupiter-params'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
+}
+
+test {
+    useJUnitPlatform()
+}
